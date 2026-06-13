@@ -1,0 +1,3 @@
+Titulo:_Santa_Bíblia
+Categorias:_ANTIGUO_Y_NUEVO_TESTAMENTO
+Descripción:_Referencias:_©SOCIEDADES_BIBLICAS_UNIDAS._1960._Ayuda_para_el_lector
